@@ -3,32 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Earth day iSpy</title>
-  <link rel="stylesheet" href="style.css"/>
+  <title>Earth Day iSpy</title>
+  <link rel="stylesheet" href="homepage.css" />
 </head>
 <body>
+  <main class="home">
+    <section class="hud" aria-label="Game status">
+      <div class="hud-left">
+        <div class="hud-item">
+          <span class="label">Lives</span>
+          <span class="value">3</span>
+        </div>
+        <div class="hud-item">
+          <span class="label">Timer</span>
+          <span class="value">00:00</span>
+        </div>
+      </div>
 
-  <div class="topbar">
-    <div class="hud">Score: <span id="score">0</span></div>
-    <div class="hud">Time: <span id="time">0</span>s</div>
+      <div class="hud-right">
+        <div class="hud-item">
+          <span class="label">Items</span>
+          <span class="value">?</span>
+        </div>
+      </div>
+    </section>
 
-    <div class="lives" id="lives"></div>
-    <div class="targets" id="targets"></div>
-  </div>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Earth Day iSpy</p>
+        <h1>Welcome to the game</h1>
+        <p class="intro">
+          Find the items that have or contain single-use plastics as fast as you can.
+          Watch your lives, keep an eye on the timer, and use the question mark counter
+          in the top right to track how many items you need to find.
+        </p>
+
+        <a class="play-button" href="game/index.html">Play Game</a>
+      </div>
+    </section>
 
 
-    <div class="game-area" id="gameArea"></div>
-
-
-  <div class="popup" id="popup">
-    <div class="popup-card">
-      <h2 id="popupTitle">Level Complete!</h2>
-      <p id="popupText"></p>
-      <button id="nextBtn">Next Page</button>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
-    
+    <footer class="footer">
+      <p>This game was made by Logan.</p>
+    </footer>
+  </main>
 </body>
 </html>
