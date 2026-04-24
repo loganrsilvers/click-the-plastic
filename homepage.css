@@ -57,6 +57,7 @@ font-family: Arial, sans-serif;
 
 .hero-content {
   width: min(100%, 700px);
+  max-width: 400px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -104,4 +105,51 @@ font-family: Arial, sans-serif;
     justify-content: space-between;
   }
 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.earthL,
+.earthR {
+  position: fixed;
+  top: 50%;
+  width: 700px;           /* adjust size */
+  height: 700px;          /* keep it a circle */
+  border-radius: 50%;
+  background-image: url("earth.png"); /* your earth image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: spin 40s linear infinite;
+  z-index: -1;
+  pointer-events: none;
+  transform-origin: center;
+  transform: translateY(-50%);
+}
+
+.earthL {
+  left: -350px; /* half of width, so half shows */
+}
+
+.earthR {
+  right: -350px; /* half of width, so half shows */
+}
+
+@keyframes spin {
+  from {
+    transform: translateY(-50%) rotate(0deg);
+  }
+  to {
+    transform: translateY(-50%) rotate(360deg);
+  }
 }

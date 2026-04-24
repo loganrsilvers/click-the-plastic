@@ -86,7 +86,6 @@
 
     .popup-card {
       background: white;
-      border-radius: 16px;
       padding: 24px;
       max-width: 420px;
       width: 100%;
@@ -97,9 +96,26 @@
       margin-top: 12px;
       padding: 10px 16px;
       border: none;
-      border-radius: 10px;
       cursor: pointer;
-      background: #2f9e63;
+      background: #000000;
+      color: white;
+      font-size: 16px;
+    }
+    
+    .popup-card {
+      background: white;
+      padding: 24px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .popup-card button {
+      margin-top: 12px;
+      padding: 10px 16px;
+      border: none;
+      cursor: pointer;
+      background: #000000;
       color: white;
       font-size: 16px;
     }

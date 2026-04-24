@@ -63,7 +63,7 @@
       popupText.textContent = win
         ? `You found all the plastic items! Score: ${score}. Time: ${time}s.`
         : `Game over! Score: ${score}. Time: ${time}s.`;
-      nextBtn.textContent = win ? "Go to Next Page" : "Try Again";
+      nextBtn.textContent = win ? "Click to Continue" : "Try Again";
     }
 
     function checkWin() {
