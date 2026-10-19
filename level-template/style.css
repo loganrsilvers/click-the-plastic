@@ -1,0 +1,97 @@
+:root {
+  --font-family: Arial, sans-serif;
+  --black: #000;
+  --white: #fff;
+  --grey: #e8e8ee;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  color: var(--black);
+  text-align: center;
+}
+
+.topbar, .lives, .targets {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.topbar {
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--grey);
+}
+
+.hud {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.game-area {
+  position: relative;
+  width: min(900px, 95vw);
+  height: 600px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--grey);
+}
+
+.item {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.found {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--black) 55%, transparent);
+}
+
+.popup.show {
+  display: flex;
+}
+
+.popup-card {
+  width: min(420px, 90vw);
+  padding: 24px;
+  background: var(--white);
+}
+
+.popup-card button {
+  padding: 10px 16px;
+  border: 0;
+  background: var(--black);
+  color: var(--white);
+  cursor: pointer;
+  font-size: 16px;
+}
